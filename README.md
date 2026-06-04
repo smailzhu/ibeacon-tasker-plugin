@@ -6,6 +6,7 @@
 
 [![Android build](https://github.com/smailzhu/ibeacon-tasker-plugin/actions/workflows/android.yml/badge.svg?branch=main)](https://github.com/smailzhu/ibeacon-tasker-plugin/actions/workflows/android.yml)
 [![Latest tag](https://img.shields.io/github/v/tag/smailzhu/ibeacon-tasker-plugin?label=latest)](https://github.com/smailzhu/ibeacon-tasker-plugin/tags)
+[![F-Droid](https://img.shields.io/f-droid/v/io.github.smailzhu.ibeacontasker?label=F-Droid)](https://f-droid.org/packages/io.github.smailzhu.ibeacontasker/)
 [![License](https://img.shields.io/github/license/smailzhu/ibeacon-tasker-plugin)](LICENSE)
 
 Native Android plug-in for Tasker that performs a short Bluetooth LE scan for iBeacon advertisements and returns matching beacon details as Tasker local variables.
